@@ -1,4 +1,3 @@
-
 ## 🌌 GitHub Snake
 
 <picture>
@@ -7,38 +6,16 @@
   <img alt="github-snake" src="https://raw.githubusercontent.com/Vic428-human/Vic428-human/output/github-snake.svg" />
 </picture>
 
-# Hi, I'm Builder 👋
+Hi there, I'm Builder 👋
+Full-Stack Software Engineer
+I build enterprise apps that make day-to-day work smoother, mainly using C# / .NET, WinForms, ASP.NET Core, React / TypeScript, and SQL databases.
+I love untangling messy business logic—from orders and warehouse workflows to database consistency and refreshing legacy systems. Off the clock, I tinker with Go, PostgreSQL, React, and Unity / VR.
+🛠️ Tech Stack
+ * Backend: C#, .NET, ASP.NET Core, EF Core, Go (Gin), REST APIs
+ * Frontend & Desktop: React, TypeScript, Tailwind CSS, WinForms
+ * Data: SQL Server, Oracle, PostgreSQL, SQL Transactions & Locking
+ * Focus & Side Quests: Auth (JWT/Session), Layered Architecture, Unity 6, WebSocket/SSE
 
-### Software Engineer | Full-Stack Development
-
-I am a software engineer focused on building and maintaining enterprise applications, with practical experience in **C# / .NET, WinForms, ASP.NET Core, React / TypeScript, and relational databases**.
-
-My professional work involves translating complex business requirements into reliable software, including booking and order management, warehouse operations, customer and contract management, authentication, and approval workflows.
-
-I particularly enjoy solving problems involving **business logic, database transactions, data consistency, access control, and legacy system refactoring**.
-
-Beyond professional development, I independently build projects using **Go, PostgreSQL, React, and Unity / VR**, exploring concurrency, realtime communication, domain modelling, and modular system architecture.
-
----
-
-## 🛠️ Technical Stack
-
-| Category | Technologies |
-| --- | --- |
-| Backend | C#, .NET, ASP.NET Core, EF Core, REST APIs, Go, Gin |
-| Frontend | React, TypeScript, Vite, Tailwind CSS |
-| Desktop | Windows Forms (WinForms) |
-| Databases | SQL Server, Oracle, PostgreSQL (Neon) |
-| Authentication | Session Authentication, JWT, Password Hashing |
-| Architecture | Service / Repository Patterns, Layered Architecture, API Integration |
-| Data Integrity | SQL Transactions, Rollback, Row-Level Locking, Unique Constraints |
-| Additional | Java, Unity 6, XR Interaction Toolkit, WebSocket, SSE |
-
----
-
-## 💼 Professional Experience
-
-My professional development experience focuses on enterprise applications where business rules, operational workflows, and database consistency are essential.
 
 ### 01. Banquet Booking & Venue Operations Systems
 
