@@ -1,203 +1,120 @@
-## 🌌 GitHub Snake
+🌌 GitHub Snake
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vic428-human/Vic428-human/output/github-snake.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vic428-human/Vic428-human/output/github-snake.svg" />
   <img alt="github-snake" src="https://raw.githubusercontent.com/Vic428-human/Vic428-human/output/github-snake.svg" />
-</picture>
+</picture>Hi there, I'm Builder 👋
 
-Hi there, I'm Builder 👋
-Full-Stack Software Engineer
-I build enterprise apps that make day-to-day work smoother, mainly using C# / .NET, WinForms, ASP.NET Core, React / TypeScript, and SQL databases.
-I love untangling messy business logic—from orders and warehouse workflows to database consistency and refreshing legacy systems. Off the clock, I tinker with Go, PostgreSQL, React, and Unity / VR.
-🛠️ Tech Stack
- * Backend: C#, .NET, ASP.NET Core, EF Core, Go (Gin), REST APIs
- * Frontend & Desktop: React, TypeScript, Tailwind CSS, WinForms
- * Data: SQL Server, Oracle, PostgreSQL, SQL Transactions & Locking
- * Focus & Side Quests: Auth (JWT/Session), Layered Architecture, Unity 6, WebSocket/SSE
+Full-Stack Software Engineer｜全端軟體工程師
 
+專注於企業應用系統開發、商業邏輯設計、資料庫一致性與系統架構重構。
 
-### 01. Banquet Booking & Venue Operations Systems
+具備從需求分析、資料庫建模、後端 API 到前端介面的開發經驗，擅長將複雜的業務流程轉化為可維護、可擴充的系統。
 
-**C# · WinForms · SQL · Legacy System Refactoring**
+工作之餘，持續探索 Go、PostgreSQL、即時通訊、Unity 與 VR 沉浸式技術。
 
-Developing and maintaining enterprise applications for venue reservations, booking operations, and order management.
+🛠️ 技術棧
 
-**Key Responsibilities & Contributions**
-
-- Developed and maintained booking workflows involving master orders, sub-orders, venues, equipment, and catering services.
-- Implemented venue availability and booking conflict validation.
-- Handled time-based pricing, overtime calculations, and booking status transitions.
-- Integrated database transactions to maintain consistency across related records.
-- Gradually separated business logic from large WinForms forms into reusable Service and Repository components.
-- Preserved existing business behaviour while improving code maintainability and extensibility.
-
-**Engineering Focus:** Business Rules · Transaction Management · Legacy Refactoring · Data Consistency
-
-### 02. PDA / RFID Warehouse & Inventory Systems
-
-**C# · REST APIs · SQL · System Integration**
-
-Worked on warehouse and inventory management applications supporting device-driven operational workflows.
-
-**Key Responsibilities & Contributions**
-
-- Developed functionality supporting receiving, stocktaking, and inventory return processes.
-- Implemented IMEI validation, duplicate inventory detection, and quantity verification.
-- Integrated backend validation with PDA / RFID operational workflows.
-- Applied transaction and rollback mechanisms to prevent partially completed inventory updates.
-- Worked with relational data structures to maintain consistency between warehouse operations and inventory records.
-
-**Engineering Focus:** Inventory Validation · API Integration · Database Transactions · Operational Reliability
-
-### 03. Accounting Customer & Contract Management System
-
-**ASP.NET Core · EF Core · React · TypeScript · SQL Server**
-
-Developing an internal enterprise application integrating employee information, customer management, authentication, and group-based access control.
-
-**Key Responsibilities & Contributions**
-
-- Designed employee and department data structures supporting internal HR synchronisation.
-- Implemented batch employee synchronisation from staging data with duplicate checks and transaction handling.
-- Applied database unique constraints to prevent duplicated employee identifiers.
-- Developed session-based authentication with verification codes and secure password hashing.
-- Implemented first-login password change requirements.
-- Designed group-based module permissions with Read / Write access levels.
-- Developed customer information management interfaces supporting multiple contact records.
-- Structured authorisation components to support future special permissions and data-level access rules.
-
-**Current Development Focus**
-
-- Data Scope Authorisation.
-- Customer ownership and access restrictions.
-- Contract approval permissions and workflow integration.
-
-**Engineering Focus:** Authentication · Authorisation · HR Integration · Database Integrity · Enterprise Architecture
-
-### 04. Foundation Management & Approval Workflow System
-
-**ASP.NET Core · React · TypeScript · EF Core**
-
-Designed an internal management system architecture involving organisational structures, approval rules, and payment workflows.
-
-**Key Responsibilities & Contributions**
-
-- Modelled approval requirements based on departments, organisational roles, and monetary thresholds.
-- Designed approval-step records to represent the routing of individual requests.
-- Introduced current-approver tracking to identify pending approval responsibilities.
-- Considered self-approval prevention and exceptions for designated management roles.
-- Structured workflow-resolution concepts to separate business decisions from application and persistence concerns.
-
-**Engineering Focus:** Workflow Design · Business Rule Modelling · Approval Architecture
+領域| 技術
+後端開發| C#、.NET、ASP.NET Core、EF Core、Go、Gin
+前端與桌面| React、TypeScript、Tailwind CSS、WinForms
+資料庫| SQL Server、Oracle、PostgreSQL
+系統架構| REST API、Layered Architecture、JWT、Session
+延伸技術| Unity 6、XR、WebSocket、SSE
 
 ---
 
-## 🚀 Personal Side Projects
+💼 企業系統開發經驗
 
-Outside professional work, I independently develop applications to explore backend architecture, transactional reliability, realtime systems, and immersive technologies.
+01. 宴會訂席與場地營運系統
 
-These projects provide opportunities to experiment with different languages and frameworks while applying engineering principles learned from enterprise development.
+C# · WinForms · SQL
 
-### 01. NEXELYTH Marketplace
+- 主子訂單、場地、設備及餐飲服務流程開發。
+- 場地預約衝突檢查、時段計價及超時計算。
+- 資料庫交易管理與跨資料表一致性控制。
+- 既有系統重構，逐步分離 Service 與 Repository 層。
 
-**React · TypeScript · Go · Gin · Neon PostgreSQL**
+02. PDA / RFID 倉儲與庫存管理系統
 
-**[View GitHub Repository](https://github.com/vc428803/nexelyth-marketplace)**
+C# · REST API · SQL
 
-A virtual-item marketplace and auction platform designed around item ownership, competitive bidding, wallet balances, and transaction-safe settlement.
+- 收貨、盤點及庫存退回流程開發。
+- IMEI 驗證、重複庫存檢查及數量核對。
+- PDA / RFID 設備與後端系統整合。
+- Transaction 與 Rollback 機制，確保庫存異動完整性。
 
-**Implemented Features**
+03. 會計客戶與合約管理系統
 
-- User authentication using JWT and HttpOnly Cookies.
-- Inventory ownership validation and auction listing management.
-- Auction bidding APIs with minimum-increment and expiry checks.
-- PostgreSQL row-level locking using `SELECT ... FOR UPDATE`.
-- Wallet fund reservation and release using `BID_HOLD` and `BID_RELEASE`.
-- Transaction-safe auction settlement and item ownership transfer.
-- Background worker for processing expired auctions.
-- Basic end-to-end transaction and settlement verification.
+ASP.NET Core · EF Core · React · TypeScript · SQL Server
 
-**Currently Developing**
+- 員工與部門資料建模、HR 資料批次同步。
+- Session、OTP 驗證、密碼雜湊及首次登入密碼變更。
+- 群組權限管理與模組級 Read / Write 控制。
+- 客戶資料管理、聯絡人關聯及資料存取權限架構。
 
-- Auction-specific Server-Sent Events (SSE).
-- Realtime bidding notifications.
-- Frontend bidding integration.
-- Extended concurrency and rollback testing.
+開發方向： Data Scope、客戶歸屬權限、合約審核流程。
 
-**Key Engineering Concepts**
+04. 基金會管理與簽核系統
 
-`Database Transactions` · `Row-Level Locking` · `Concurrency Control` · `Idempotency` · `Background Workers` · `Data Integrity`
+ASP.NET Core · EF Core · React · TypeScript
 
-### 02. NEXELYTH — Unity VR World Prototype
-
-**Unity 6 · C# · URP · XR Interaction Toolkit**
-
-**[View GitHub Repository](https://github.com/vc428803/Nexelyth)**
-
-An experimental VR world exploring immersive interaction, modular gameplay systems, multi-scene world transitions, and player-state management.
-
-**Implemented Features**
-
-- Portal-based teleportation between virtual worlds.
-- Additive scene loading with a persistent XR Origin.
-- Shared world-travel service abstraction.
-- Centralised player-location management.
-- Three-slot memo teleportation system.
-- World Space UI and immersive in-game menu interactions.
-- XR player awakening and visual transition effects.
-
-**Future Development**
-
-- ASP.NET Core backend integration.
-- Database-backed player-state persistence.
-- Cross-platform inventory synchronisation.
-- Expanded VR world interactions.
-
-**Key Engineering Concepts**
-
-`C# Architecture` · `Service Abstraction` · `State Management` · `Scene Lifecycle` · `XR Interaction`
+- 依部門、組織角色及金額門檻設計簽核規則。
+- 多層級簽核流程與當前審核者追蹤。
+- 自我審核限制及特殊權限例外設計。
+- 簽核規則與應用層、資料存取層解耦設計。
 
 ---
 
-## 🧠 Engineering Strengths
+🚀 個人研發專案
 
-### Business Logic & Workflow Design
+01. NEXELYTH Marketplace｜虛擬資產交易平台
 
-I focus on understanding how systems operate in real business environments before translating requirements into application logic.
+React · TypeScript · Go · Gin · PostgreSQL
 
-This includes booking restrictions, approval routing, inventory validation, and access-control rules.
+"GitHub Repository" (https://github.com/vc428803/nexelyth-marketplace)
 
-### Database Transactions & Data Consistency
+以虛擬資產交易、競標及錢包結算為核心的交易平台。
 
-I use validation, relational constraints, transactions, and rollback mechanisms to reduce the risk of inconsistent application states.
+- JWT 與 HttpOnly Cookie 身分驗證。
+- PostgreSQL Row-Level Locking（"SELECT ... FOR UPDATE"）。
+- 競標資金凍結、釋放及交易結算。
+- 資產所有權轉移與背景排程處理。
+- 探索 SSE 即時競標、併發控制與冪等性設計。
 
-My personal projects further explore concurrency control, row-level locking, and idempotent processing.
+核心技術： "Concurrency Control" · "Database Transactions" · "Idempotency" · "Background Workers"
 
-### Maintainable System Architecture
+02. NEXELYTH VR World｜沉浸式虛擬世界
 
-I prefer separating presentation, business logic, and data access responsibilities.
+Unity 6 · C# · URP · XR Interaction Toolkit
 
-When working with existing systems, I favour incremental refactoring that preserves behaviour while improving maintainability and testability.
+"GitHub Repository" (https://github.com/vc428803/Nexelyth)
 
-### Backend Integration & Security
+探索模組化遊戲架構、跨場景傳送及 VR 沉浸式互動。
 
-I have practical experience designing REST APIs, authentication flows, group-based permissions, and synchronisation processes between internal systems.
+- Portal 傳送與 Additive Scene Loading。
+- 持久化 XR Origin 與玩家位置管理。
+- World Travel Service 與三組記憶傳送座標。
+- World Space UI 與沉浸式轉場效果。
 
----
-
-## 📌 Current Technical Focus
-
-| Area | Current Focus |
-| --- | --- |
-| C# / ASP.NET Core | Enterprise workflows, authentication, authorisation, system architecture |
-| SQL Server / EF Core | Data consistency, relational modelling, transaction handling |
-| Go / PostgreSQL | Concurrent bidding, transaction-safe settlement, realtime event integration |
-| React / TypeScript | Enterprise interfaces, API integration, frontend state management |
-| Unity / C# | Modular VR systems, persistent runtime state, XR interactions |
+核心技術： "State Management" · "Service Abstraction" · "Scene Lifecycle" · "XR Interaction"
 
 ---
 
-### Building reliable business systems and exploring new technologies through hands-on engineering.
+🧠 核心工程能力
 
-*Clean Architecture · Business Logic · Data Integrity · Continuous Improvement*
+專業領域| 工程能力
+商業邏輯| 複雜業務規則、訂單流程、庫存及簽核設計
+資料可靠性| Transaction、Rollback、Locking、Concurrency
+系統架構| 分層架構、職責分離、既有系統重構
+資訊安全| 身分驗證、權限控管、資料存取限制
+系統整合| REST API、跨系統資料同步、設備整合
+
+---
+
+Build Reliable Systems. Explore Beyond Boundaries.
+
+打造可靠的企業系統，持續探索技術與工程的可能性。
+
+"System Architecture" · "Business Logic" · "Data Integrity" · "Continuous Improvement"
